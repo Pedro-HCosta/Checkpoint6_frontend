@@ -1,0 +1,44 @@
+{
+  "funcionarios": [
+    {
+      "id": 1,
+      "nome": "Dr. João Silva",
+      "cargo": "Médico Cardiologista",
+      "setor": "Cardiologia",
+      "turno": "Manhã",
+      "salario": 12500.00
+    },
+    {
+      "id": 2,
+      "nome": "Enf. Maria Santos",
+      "cargo": "Enfermeira Chefe",
+      "setor": "UTI",
+      "turno": "Noite",
+      "salario": 6800.00
+    },
+    {
+      "id": 3,
+      "nome": "Ana Costa",
+      "cargo": "Recepcionista",
+      "setor": "Recepção",
+      "turno": "Tarde",
+      "salario": 2500.00
+    },
+    {
+      "id": 4,
+      "nome": "Dr. Carlos Eduardo",
+      "cargo": "Cirurgião Geral",
+      "setor": "Centro Cirúrgico",
+      "turno": "Integral",
+      "salario": 15000.00
+    },
+    {
+      "id": 5,
+      "nome": "Mariana Oliveira",
+      "cargo": "Técnica de Enfermagem",
+      "setor": "Pediatria",
+      "turno": "Tarde",
+      "salario": 3200.00
+    }
+  ]
+}
